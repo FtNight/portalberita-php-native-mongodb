@@ -1,5 +1,8 @@
 FROM php:8.2-apache
 
+# Configure Apache to listen on port 7860 for Hugging Face Spaces compatibility
+RUN sed -i 's/80/7860/g' /etc/apache2/ports.conf /etc/apache2/sites-available/*.conf
+
 # Install system dependencies and PHP MongoDB Extension
 RUN apt-get update && apt-get install -y \
     libssl-dev \
@@ -25,5 +28,5 @@ RUN if [ -f composer.json ]; then \
 # Set proper permissions for Apache
 RUN chown -R www-data:www-data /var/www/html/
 
-# Expose port 80
-EXPOSE 80
+# Expose port 7860
+EXPOSE 7860
