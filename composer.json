@@ -1,0 +1,6 @@
+{
+    "require": {
+        "ext-mongodb": "*",
+        "mongodb/mongodb": "^2.3"
+    }
+}

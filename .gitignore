@@ -1,0 +1,15 @@
+node_modules/
+vendor/
+.env
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cache/
+dist/
+build/
+*.zip
+.composer.lock
